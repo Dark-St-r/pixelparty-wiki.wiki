@@ -9,8 +9,3 @@ Each token you own, allows you to draw on a 20x20px frame.
 
 ![multiFrame](https://github.com/Dark-St-r/pixelparty-wiki/assets/93423666/34abe80a-a9c5-4ade-8b52-5cd359c7d723)
 If you need a larger canvas you could buy several connected frames to draw a larger frame.
-
-# Visit US
-I don't know about you, but I am excited to see what you can create. Visit [Pixelparty](https://pixelparty.marmaj.org/) and give it a go.
-
-Not sure what to do? Check out our Getting Started guide for the quick and easy secret to share your art with the community.
